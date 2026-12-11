@@ -8,7 +8,7 @@
   <a href="#bench-results">Bench results</a> ·
   <a href="#hardware">Hardware</a> ·
   <a href="#design-files">Design files</a> ·
-  <a href="Report.pdf">Project report</a>
+  <a href="docs/Report.pdf">Project report</a>
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@ The **120 × 75 mm main PCB** carries the waveform and output circuits. The **50
 | :---: | :---: |
 | <img src="docs/images/main-pcb.png" width="440" alt="Altium layout of the two-layer waveform generator PCB"> | <img src="docs/images/power-pcb.png" width="440" alt="Altium layout of the separate board for the regulated positive and negative 12-volt rails"> |
 
-The SolidWorks enclosure houses both boards and provides front-panel access to the controls. The report includes an exterior render and a view of the internal layout.
+The [SolidWorks enclosure](enclosure-design/) houses both boards and provides front-panel access to the controls. The report includes an exterior render and a view of the internal layout.
 
 ## Design files
 
@@ -74,7 +74,8 @@ The SolidWorks enclosure houses both boards and provides front-panel access to t
 | [Function generator simulation.ms14](Function%20generator%20simulation.ms14) | Circuit simulation for the four waveform modes and output circuitry | NI Multisim |
 | [Function_Generator.PrjPcb](Main%20pcb/Function_Generator.PrjPcb) | Main board project, with its schematic and PCB layout in `Main pcb/` | Altium Designer |
 | [power.PrjPcb](Power%20pcb/power.PrjPcb) | Power board project, with its schematic and PCB layout in `Power pcb/` | Altium Designer |
-| [Report.pdf](Report.pdf) | Circuit derivations, test results, PCB layouts, and enclosure design | PDF viewer |
+| [Enclosure design](enclosure-design/) | SolidWorks part files for the enclosure | SolidWorks |
+| [Report.pdf](docs/Report.pdf) | Circuit derivations, test results, PCB layouts, and enclosure design | PDF viewer |
 
 ## Team
 
@@ -87,4 +88,4 @@ The SolidWorks enclosure houses both boards and provides front-panel access to t
 | Thennakoon S.M.N.L | PCB assembly and enclosure design |
 | Thennakoon T.M.D.N | PCB design and sine-wave simulation |
 
-Figures and measurements are from the [project report](Report.pdf).
+Figures and measurements are from the [project report](docs/Report.pdf).
